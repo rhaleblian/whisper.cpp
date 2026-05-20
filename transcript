@@ -1,0 +1,1 @@
+./build/bin/whisper-cli -f ~/Downloads/Howl_No_Ugoku_Shiro_HD.wav -l ja -m models/ggml-base.bin
